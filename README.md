@@ -32,8 +32,6 @@ Il laboratorio ADiVuS può essere configurato in due modi:
 È possibile adattare le caratteristiche delle macchine in base alla disponibilità dell'hardware utilizzato. Si consiglia l'esecuzione delle tre macchine destinate all'ambiente Active Directory in un host separato per la macchina utilizzata per l'attacco.
 È consigliato usare Kali Linux per attaccare l'ambiente in quanto dispone di molti strumenti utilizzati per l'attacco già preinstallati.
 
-Certamente! Ecco una sezione aggiuntiva che elenca gli attacchi possibili nel tuo laboratorio ADiVuS:
-
 ## ADiVuS presenta delle vulnerabilità al fine di ricreare un ambiente il più simile possibile alla realtà, in cui simulare frequenti attacchi aziendali:
 
 1. **Scansione della rete con nmap**: Utilizzando lo strumento nmap, è possibile eseguire una scansione della rete per individuare i dispositivi e le porte aperte nel dominio.
